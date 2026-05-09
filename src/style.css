@@ -1,0 +1,104 @@
+:root {
+  font-family:
+    Arial,
+    "Microsoft YaHei",
+    "PingFang SC",
+    "Helvetica Neue",
+    sans-serif;
+  color: #222f3e;
+  background: #f5f7fa;
+  font-size: 14px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 1180px;
+  background: #f5f7fa;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.el-button {
+  border-radius: 2px;
+}
+
+.el-button.el-button--large {
+  height: 40px;
+  min-width: 66px;
+  padding: 0 18px;
+}
+
+.el-input__wrapper,
+.el-select__wrapper {
+  border-radius: 2px;
+}
+
+.el-input--large,
+.el-select--large {
+  min-height: 40px;
+}
+
+.el-input--large .el-input__wrapper,
+.el-select--large .el-select__wrapper {
+  height: 40px;
+}
+
+.el-date-editor.el-input__wrapper {
+  border-radius: 2px;
+}
+
+.el-date-editor.el-input__wrapper.el-input__wrapper {
+  height: 40px;
+}
+
+.el-date-editor.el-date-editor--daterange {
+  width: 300px;
+  flex-grow: 0;
+}
+
+.el-table {
+  --el-table-header-bg-color: #f8f9fb;
+  --el-table-border-color: #ebeef3;
+  color: #263445;
+  font-size: 14px;
+}
+
+.el-table th.el-table__cell {
+  color: #202938;
+  font-weight: 600;
+}
+
+.el-table .cell {
+  line-height: 20px;
+}
+
+.el-table__body .cell,
+.el-table__footer .cell {
+  white-space: nowrap;
+}
+
+.el-table__footer-wrapper td.el-table__cell {
+  background: #f4f6f9;
+  color: #1f2937;
+  font-weight: 700;
+}
+
+.el-popper {
+  font-size: 14px;
+}
